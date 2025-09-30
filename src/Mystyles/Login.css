@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150vh;
+}
+
+.login-box {
+    background-color: yellow;
+    padding: 50px; /* Increased padding */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 500px; /* Increased width */
+    height: 600px; /* Increased height */
+    text-align: center;
+}
+
+.login-box h1 {
+    margin-bottom: 30px;
+    color:yellow;
+}
+
+.login-box label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    color:yellow;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.login-box button:hover {
+    background-color: #0056b3;
+}
+
+.remember-me {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    margin-top: 10px;
+    text-align:start;
+}
+
+.remember-me input {
+    margin-right: 0.1px;
+}
+
+button {
+    width: 270px;
+    padding: 10px;
+    background-color: #007bff;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: red;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    font-size: 60px;
+    background-color: blue;
+    font-style: bold;
+    font-family:'Courier New', Courier, monospace;
+}
+
+input {
+    width: 250px;
+    padding: 9px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+* {
+    background-color: whitesmoke;
+   
+}
